@@ -21,8 +21,7 @@
 |------|------|
 | Repository | [https://github.com/rohaan2802/Information_Security](https://github.com/rohaan2802/Information_Security) |
 | GitHub Pages | [https://rohaan2802.github.io/Information_Security/](https://rohaan2802.github.io/Information_Security/) |
-| Books folder | [Books](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Books) |
-| Exams folder | [Exams](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Exams) |
+| Course Outline | [Course Outline](https://github.com/rohaan2802/Information_Security/blob/main/docs/COURSE_OUTLINE.md) |
 
 ---
 
