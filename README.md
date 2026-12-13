@@ -21,8 +21,7 @@
 |------|------|
 | Repository | [https://github.com/rohaan2802/Information_Security](https://github.com/rohaan2802/Information_Security) |
 | GitHub Pages | [https://rohaan2802.github.io/Information_Security/](https://rohaan2802.github.io/Information_Security/) |
-| Course Outline | [https://rohaan2802.github.io/Information_Security/](https://github.com/rohaan2802/Information_Security/blob/main/docs/COURSE_OUTLINE.md) |
-
+| Course Outline | [https://github.com/rohaan2802/Information_Security/blob/main/docs/COURSE_OUTLINE.md](https://github.com/rohaan2802/Information_Security/blob/main/docs/COURSE_OUTLINE.md) |
 ---
 
 ## Table of Contents
