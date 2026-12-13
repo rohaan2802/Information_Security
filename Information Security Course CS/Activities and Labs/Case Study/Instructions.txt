@@ -1,0 +1,19 @@
+Read the assigned case studies on . For each case, identify:
+
+---------------------------------------------
+                       Case studies
+---------------------------------------------
+The organizational assets affected.
+The threat agent responsible for the attack.
+The main vulnerability exploited.
+The entry vector used to access the system.
+The type of malware involved.
+How the malware performed entry, concealment, propagation, and payload execution.
+The attacker’s primary objective.
+The affected elements of the CIA triad.
+The relevant stages of the Cyber Kill Chain.
+The defence principles that were missing or ineffective.
+The appropriate risk-response strategy.
+Suitable prevention, detection, and response measures
+==================================
+==================================

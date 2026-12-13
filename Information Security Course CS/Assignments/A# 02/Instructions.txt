@@ -1,0 +1,21 @@
+Break It, Then Build It: a hands-on SmartLock cryptographic system evaluation and redesign.
+
+You are given a deliberately weak smart-lock protocol (v1). Working on your own, you will attack it, then fix it:
+
+- Part A (Break it): attack v1 stage by stage on an isolated lab network and recover its secrets using standard tools.
+- Parts B and C (Build it): design a corrected v2, then implement and test its security core.
+- Part D (Measure it): report what the security costs.
+- Part E (Viva): a technical oral defence, and it is mandatory. Without it, rest of the parts are not credited.
+
+1. Assignment2_Statement.pdf. Read this first. It has the full tasks, marks, rules, and the submission format.
+2. Lab_Setup_Guide.pdf. How to build the isolated VM lab and capture traffic.
+3. SmartLock.zip. All the code, skeleton for v2, plus the other references inside it (Appendix, FUNCTIONALITY, BUILD).
+
+Key rules:
+- Individual work. C++17 only (g++ with OpenSSL).
+- Generate your own instance from your roll number (see the Statement). Every instance is unique, and your answers must match yours.
+- Do all interception and attacks only inside your own isolated lab (see Lab Setup Guide).
+- Be ready to run your own exploits and explain your own code at the viva.
+
+Submit one ZIP in your own sections placeholder under named ROLL-NUM-SECTION.zip in the layout under "Deliverables" in the Statement. 
+Deadline: as set here with submission link.

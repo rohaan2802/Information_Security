@@ -1,0 +1,13 @@
+# Editor state
+**/.vs/
+*.suo
+*.user
+~$*
+
+# Office temp files
+~$*.docx
+~$*.pptx
+
+# OS files
+Thumbs.db
+.DS_Store
