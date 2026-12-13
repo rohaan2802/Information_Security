@@ -74,8 +74,9 @@
   }
   function renderZoom(center){
     if(!lb.classList.contains('open')||!lbImg.naturalWidth||!lbViewport.clientWidth)return;
-    var fit=Math.min(lbViewport.clientWidth/lbImg.naturalWidth,lbViewport.clientHeight/lbImg.naturalHeight,1);
     lbViewport.classList.toggle('zoomed',zoom>1.001);
+    if(zoom<=1.001){lbImg.style.width='';lbImg.style.height='';lbViewport.scrollLeft=lbViewport.scrollTop=0;return;}
+    var fit=Math.min(lbViewport.clientWidth/lbImg.naturalWidth,lbViewport.clientHeight/lbImg.naturalHeight,1);
     lbImg.style.width=Math.round(lbImg.naturalWidth*fit*zoom)+'px';
     lbImg.style.height=Math.round(lbImg.naturalHeight*fit*zoom)+'px';
     if(center)requestAnimationFrame(function(){lbViewport.scrollLeft=(lbViewport.scrollWidth-lbViewport.clientWidth)/2;lbViewport.scrollTop=(lbViewport.scrollHeight-lbViewport.clientHeight)/2});
@@ -85,12 +86,13 @@
     zoom=1;zoomControls();lbViewport.classList.remove('zoomed');lbViewport.scrollLeft=lbViewport.scrollTop=0;
     lbImg.style.width=lbImg.style.height='';lbImg.src=s.dataset.full;lbImg.alt=im.alt;
     lbCap.textContent=(idx+1)+' / '+v.length+' — '+s.querySelector('figcaption').firstChild.textContent.trim();
-    if(lbImg.complete)renderZoom(true);
+    if(lbImg.complete&&lbImg.naturalWidth>1)renderZoom(true);else requestAnimationFrame(function(){renderZoom(true)});
   }
   function open(s){lastFocus=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';show(visible().indexOf(s));lb.querySelector('.close').focus()}
   function close(){lb.classList.remove('open');document.body.style.overflow='';zoom=1;zoomControls();if(lastFocus)lastFocus.focus()}
-  lbImg.addEventListener('load',function(){renderZoom(true)});
+  lbImg.addEventListener('load',function(){if(lb.classList.contains('open'))renderZoom(true)});
   window.addEventListener('resize',function(){if(lb.classList.contains('open'))renderZoom(false)});
+  if(window.visualViewport){window.visualViewport.addEventListener('resize',function(){if(lb.classList.contains('open'))renderZoom(false)});window.visualViewport.addEventListener('scroll',function(){if(lb.classList.contains('open'))renderZoom(false)})}
   shots.forEach(function(s){s.querySelector('button').addEventListener('click',function(){open(s)})});
   lb.querySelector('.close').addEventListener('click',close);
   prevBtn.addEventListener('click',function(){if(zoom<=1.001)show(idx-1)});
