@@ -19,6 +19,8 @@ These are my notes on how CS-3002 was taught, in the order we covered things. Ea
 | 14 | Access Control | Access modes, identification, authentication, authorization, auditing | [Lecture 14 - Access Control](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Lecture%2014%20-%20Access%20Control) |
 | 15 | CSRF, Cookies and XSS | CSRF, URL side effects, cookies, session state, XSS again | [Lecture 15 - CSRF, Cookies and XSS](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Lecture%2015%20-%20CSRF%2C%20Cookies%20and%20XSS) |
 
+The [revision notes index](../README.md#revision-notes) links to PDFs for selected weeks.
+
 ## Assessment plan
 
 | Item | When | Folder |

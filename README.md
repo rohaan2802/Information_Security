@@ -34,11 +34,12 @@
 6. [Quizzes](#quizzes)
 7. [Activities and Case Studies](#activities-and-case-studies)
 8. [Books](#books)
-9. [Folder Structure](#folder-structure)
-10. [How to Use This Repository](#how-to-use-this-repository)
-11. [Screenshots](#screenshots)
-12. [License](#license)
-13. [Author](#author)
+9. [Revision Notes](#revision-notes)
+10. [Folder Structure](#folder-structure)
+11. [How to Use This Repository](#how-to-use-this-repository)
+12. [Screenshots](#screenshots)
+13. [License](#license)
+14. [Author](#author)
 
 ---
 
@@ -55,6 +56,8 @@ It covers:
 - **Activities and case studies** - DES, AES, RSA and Diffie-Hellman activities, the Week 3 case study and the ENISA threat report
 - **7 reference books** - Stallings, Stamp, Anderson, Ciampa, Forouzan, Panko and the Sophos Threatsaurus
 
+- **11 revision PDFs** for selected weeks, including a separate Week 15 summary
+
 > Course: **CS-3002 - Information Security** - Department of Computer Science, FAST-NUCES
 
 ---
@@ -69,7 +72,7 @@ It covers:
 | Quizzes | [Quizzes](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Quizzes) | 20 quiz papers and answer keys |
 | Activities | [Activities and Labs](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Activities%20and%20Labs) | DES, AES, RSA and Diffie-Hellman activities, case study |
 | Books | [Books](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Books) | 7 security and cryptography books |
-| Notes | [Notes](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Notes) | Block cipher notes, Galois field notes, policy links |
+| Notes | [Notes](https://github.com/rohaan2802/Information_Security/tree/main/Information%20Security%20Course%20CS/Notes) | [Revision PDFs](#revision-notes), block cipher notes, Galois field notes and policy links |
 
 ---
 
@@ -175,6 +178,22 @@ A week-by-week summary is in [docs/COURSE_OUTLINE.md](docs/COURSE_OUTLINE.md).
 
 ---
 
+## Revision Notes
+
+- [Week 1](Information%20Security%20Course%20CS/Notes/Week01_Content.pdf)
+- [Week 2](Information%20Security%20Course%20CS/Notes/Week02_Content.pdf)
+- [Week 3](Information%20Security%20Course%20CS/Notes/Week03_Content.pdf)
+- [Weeks 4-5](Information%20Security%20Course%20CS/Notes/Week04_05_Content.pdf)
+- [Week 7](Information%20Security%20Course%20CS/Notes/Week07_Content.pdf)
+- [Week 8](Information%20Security%20Course%20CS/Notes/Week08_Content.pdf)
+- [Week 12](Information%20Security%20Course%20CS/Notes/Week12_Content.pdf)
+- [Week 13](Information%20Security%20Course%20CS/Notes/Week13_Content.pdf)
+- [Week 14](Information%20Security%20Course%20CS/Notes/Week14_Content.pdf)
+- [Week 15](Information%20Security%20Course%20CS/Notes/Week15_Content.pdf)
+- [Week 15 summary](Information%20Security%20Course%20CS/Notes/Week-15-Content_Summary.pdf)
+
+---
+
 ## Folder Structure
 
 ```
@@ -226,7 +245,7 @@ Information_Security/
    git clone https://github.com/rohaan2802/Information_Security.git
    ```
 3. **Download only what you need** - open a file and press the download button, or grab the [whole repo as ZIP](https://github.com/rohaan2802/Information_Security/archive/refs/heads/main.zip).
-4. **Revise by topic** - follow the lecture order, then attempt the matching quiz and the assignment.
+4. **Revise by topic** - use the [revision notes](#revision-notes) with the lectures, then try the matching quiz and assignment.
 5. **Exam prep** - try the Sessional 1 paper first, then check the solution.
 
 ### DVWA lab (Lecture 12)
