@@ -273,123 +273,123 @@ Open a screenshot on the website to zoom with the controls or a two-finger pinch
 
 ### 1. Repository Folder Structure
 
-<p align="center"><img src="assets/screenshots/01_repository_structure.png" alt="Repository Folder Structure" width="900"></p>
+<p align="left"><img src="assets/screenshots/01_repository_structure.png" alt="Repository Folder Structure" width="900"></p>
 
 ### 2. Lecture 01 - Unintended Autonomous Harm
 
-<p align="center"><img src="assets/screenshots/02_lecture01_intro_security.png" alt="Lecture 01 - Unintended Autonomous Harm" width="900"></p>
+<p align="left"><img src="assets/screenshots/02_lecture01_intro_security.png" alt="Lecture 01 - Unintended Autonomous Harm" width="900"></p>
 
 ### 3. Lecture 02 - Security Concepts (Week 1 recap)
 
-<p align="center"><img src="assets/screenshots/03_lecture02_security_concepts.png" alt="Lecture 02 - Security Concepts (Week 1 recap)" width="900"></p>
+<p align="left"><img src="assets/screenshots/03_lecture02_security_concepts.png" alt="Lecture 02 - Security Concepts (Week 1 recap)" width="900"></p>
 
 ### 4. Lecture 03 - APTs and the Cyber Kill Chain
 
-<p align="center"><img src="assets/screenshots/04_lecture03_cyber_kill_chain.png" alt="Lecture 03 - APTs and the Cyber Kill Chain" width="900"></p>
+<p align="left"><img src="assets/screenshots/04_lecture03_cyber_kill_chain.png" alt="Lecture 03 - APTs and the Cyber Kill Chain" width="900"></p>
 
 ### 5. Lecture 03 - Malware and Social Engineering
 
-<p align="center"><img src="assets/screenshots/05_lecture03_malware.png" alt="Lecture 03 - Malware and Social Engineering" width="900"></p>
+<p align="left"><img src="assets/screenshots/05_lecture03_malware.png" alt="Lecture 03 - Malware and Social Engineering" width="900"></p>
 
 ### 6. Lecture 04 - Introduction to Cryptography
 
-<p align="center"><img src="assets/screenshots/06_lecture04_cryptography.png" alt="Lecture 04 - Introduction to Cryptography" width="900"></p>
+<p align="left"><img src="assets/screenshots/06_lecture04_cryptography.png" alt="Lecture 04 - Introduction to Cryptography" width="900"></p>
 
 ### 7. Lecture 10 - Learning Goals: Crypto Systems
 
-<p align="center"><img src="assets/screenshots/07_lecture10_crypto_standards.png" alt="Lecture 10 - Learning Goals: Crypto Systems" width="900"></p>
+<p align="left"><img src="assets/screenshots/07_lecture10_crypto_standards.png" alt="Lecture 10 - Learning Goals: Crypto Systems" width="900"></p>
 
 ### 8. Lecture 10 - AES-GCM: Learning Goals
 
-<p align="center"><img src="assets/screenshots/08_lecture10_aes_gcm.png" alt="Lecture 10 - AES-GCM: Learning Goals" width="900"></p>
+<p align="left"><img src="assets/screenshots/08_lecture10_aes_gcm.png" alt="Lecture 10 - AES-GCM: Learning Goals" width="900"></p>
 
 ### 9. Sessional 1 - Question Paper
 
-<p align="center"><img src="assets/screenshots/10_sessional1_paper.png" alt="Sessional 1 - Question Paper" width="900"></p>
+<p align="left"><img src="assets/screenshots/10_sessional1_paper.png" alt="Sessional 1 - Question Paper" width="900"></p>
 
 ### 10. Sessional 1 - Solution
 
-<p align="center"><img src="assets/screenshots/11_sessional1_solution.png" alt="Sessional 1 - Solution" width="900"></p>
+<p align="left"><img src="assets/screenshots/11_sessional1_solution.png" alt="Sessional 1 - Solution" width="900"></p>
 
 ### 11. Sessional 2 - Question Paper
 
-<p align="center"><img src="assets/screenshots/12_sessional2_paper.png" alt="Sessional 2 - Question Paper" width="900"></p>
+<p align="left"><img src="assets/screenshots/12_sessional2_paper.png" alt="Sessional 2 - Question Paper" width="900"></p>
 
 ### 12. HTTP and SQLi Quiz - Answer Guide
 
-<p align="center"><img src="assets/screenshots/13_quiz_http_sqli.png" alt="HTTP and SQLi Quiz - Answer Guide" width="900"></p>
+<p align="left"><img src="assets/screenshots/13_quiz_http_sqli.png" alt="HTTP and SQLi Quiz - Answer Guide" width="900"></p>
 
 ### 13. RSA and Diffie-Hellman Quiz
 
-<p align="center"><img src="assets/screenshots/14_quiz_rsa_dh.png" alt="RSA and Diffie-Hellman Quiz" width="900"></p>
+<p align="left"><img src="assets/screenshots/14_quiz_rsa_dh.png" alt="RSA and Diffie-Hellman Quiz" width="900"></p>
 
 ### 14. AES Quiz
 
-<p align="center"><img src="assets/screenshots/15_quiz_aes.png" alt="AES Quiz" width="900"></p>
+<p align="left"><img src="assets/screenshots/15_quiz_aes.png" alt="AES Quiz" width="900"></p>
 
 ### 15. XSS Quiz - Student Paper
 
-<p align="center"><img src="assets/screenshots/16_quiz_xss.png" alt="XSS Quiz - Student Paper" width="900"></p>
+<p align="left"><img src="assets/screenshots/16_quiz_xss.png" alt="XSS Quiz - Student Paper" width="900"></p>
 
 ### 16. Biometrics Quiz
 
-<p align="center"><img src="assets/screenshots/17_quiz_biometrics.png" alt="Biometrics Quiz" width="900"></p>
+<p align="left"><img src="assets/screenshots/17_quiz_biometrics.png" alt="Biometrics Quiz" width="900"></p>
 
 ### 17. DES Student Activity
 
-<p align="center"><img src="assets/screenshots/18_activity_des.png" alt="DES Student Activity" width="900"></p>
+<p align="left"><img src="assets/screenshots/18_activity_des.png" alt="DES Student Activity" width="900"></p>
 
 ### 18. AES Student Homework
 
-<p align="center"><img src="assets/screenshots/19_activity_aes.png" alt="AES Student Homework" width="900"></p>
+<p align="left"><img src="assets/screenshots/19_activity_aes.png" alt="AES Student Homework" width="900"></p>
 
 ### 19. RSA and Diffie-Hellman Activity
 
-<p align="center"><img src="assets/screenshots/20_activity_rsa_dh.png" alt="RSA and Diffie-Hellman Activity" width="900"></p>
+<p align="left"><img src="assets/screenshots/20_activity_rsa_dh.png" alt="RSA and Diffie-Hellman Activity" width="900"></p>
 
 ### 20. Galois Field Notes
 
-<p align="center"><img src="assets/screenshots/21_activity_gf_notes.png" alt="Galois Field Notes" width="900"></p>
+<p align="left"><img src="assets/screenshots/21_activity_gf_notes.png" alt="Galois Field Notes" width="900"></p>
 
 ### 21. ENISA Threat Landscape 2025
 
-<p align="center"><img src="assets/screenshots/22_activity_enisa.png" alt="ENISA Threat Landscape 2025" width="900"></p>
+<p align="left"><img src="assets/screenshots/22_activity_enisa.png" alt="ENISA Threat Landscape 2025" width="900"></p>
 
 ### 22. Assignment 0 - Statement
 
-<p align="center"><img src="assets/screenshots/23_assignment00.png" alt="Assignment 0 - Statement" width="900"></p>
+<p align="left"><img src="assets/screenshots/23_assignment00.png" alt="Assignment 0 - Statement" width="900"></p>
 
 ### 23. Assignment 2 - Statement
 
-<p align="center"><img src="assets/screenshots/24_assignment02.png" alt="Assignment 2 - Statement" width="900"></p>
+<p align="left"><img src="assets/screenshots/24_assignment02.png" alt="Assignment 2 - Statement" width="900"></p>
 
 ### 24. Assignment 2 - Lab Setup Guide
 
-<p align="center"><img src="assets/screenshots/31_assignment02_lab_setup.png" alt="Assignment 2 - Lab Setup Guide" width="900"></p>
+<p align="left"><img src="assets/screenshots/31_assignment02_lab_setup.png" alt="Assignment 2 - Lab Setup Guide" width="900"></p>
 
 ### 25. Book - Computer Security (Stallings)
 
-<p align="center"><img src="assets/screenshots/25_book_stallings.png" alt="Book - Computer Security (Stallings)" width="900"></p>
+<p align="left"><img src="assets/screenshots/25_book_stallings.png" alt="Book - Computer Security (Stallings)" width="900"></p>
 
 ### 26. Book - Information Security (Stamp)
 
-<p align="center"><img src="assets/screenshots/26_book_stamp.png" alt="Book - Information Security (Stamp)" width="900"></p>
+<p align="left"><img src="assets/screenshots/26_book_stamp.png" alt="Book - Information Security (Stamp)" width="900"></p>
 
 ### 27. Book - Security Engineering (Anderson)
 
-<p align="center"><img src="assets/screenshots/27_book_anderson.png" alt="Book - Security Engineering (Anderson)" width="900"></p>
+<p align="left"><img src="assets/screenshots/27_book_anderson.png" alt="Book - Security Engineering (Anderson)" width="900"></p>
 
 ### 28. Book - CompTIA Security+ (Ciampa)
 
-<p align="center"><img src="assets/screenshots/28_book_ciampa.png" alt="Book - CompTIA Security+ (Ciampa)" width="900"></p>
+<p align="left"><img src="assets/screenshots/28_book_ciampa.png" alt="Book - CompTIA Security+ (Ciampa)" width="900"></p>
 
 ### 29. Book - Cryptography and Network Security (Forouzan)
 
-<p align="center"><img src="assets/screenshots/29_book_forouzan.png" alt="Book - Cryptography and Network Security (Forouzan)" width="900"></p>
+<p align="left"><img src="assets/screenshots/29_book_forouzan.png" alt="Book - Cryptography and Network Security (Forouzan)" width="900"></p>
 
 ### 30. Book - Corporate Computer Security (Panko)
 
-<p align="center"><img src="assets/screenshots/30_book_panko.png" alt="Book - Corporate Computer Security (Panko)" width="900"></p>
+<p align="left"><img src="assets/screenshots/30_book_panko.png" alt="Book - Corporate Computer Security (Panko)" width="900"></p>
 
 ---
 
